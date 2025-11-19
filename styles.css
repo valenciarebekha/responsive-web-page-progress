@@ -1,0 +1,46 @@
+body {
+    background-color: darkgray;
+}
+
+header {
+
+    background-color: aliceblue;
+}
+
+main {
+    background-color: aliceblue;
+}
+
+.heading {
+
+    background-color: aliceblue;
+}
+
+.sub1,
+.sub2 {
+
+
+    background-color: aliceblue;
+}
+
+aside {
+    background-color: aliceblue;
+}
+
+footer {
+    background-color: aliceblue;
+}
+
+@media screen and (max-width: 480px) {
+    header {}
+
+    main {}
+
+    .heading {}
+
+    .sub1,
+    .sub2 {}
+
+    aside {}
+
+    footer {}
